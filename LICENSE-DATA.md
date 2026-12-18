@@ -5,7 +5,7 @@ The PXRD-Sim ontology (`ontology/`), SHACL shapes (`shapes/`), and the corpus (k
 **Creative Commons Attribution 4.0 International licence (CC BY 4.0)**:
 https://creativecommons.org/licenses/by/4.0/
 
-Attribution: cite the PXRD-Sim paper and the OSF corpus repository (`https://osf.io/g364t/`; see `CITATION.cff`).
+Attribution: cite the PXRD-Sim paper and the OSF corpus repository (`https://doi.org/10.17605/OSF.IO/G364T`; see `CITATION.cff`).
 
 The crystal structures were obtained from the **Materials Project** (https://materialsproject.org),
 which distributes its data under CC BY 4.0. Cite: A. Jain et al., "Commentary: The Materials

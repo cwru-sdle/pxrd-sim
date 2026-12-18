@@ -61,7 +61,7 @@ eval = [
 Homepage = "https://cwrusdle.bitbucket.io/pxrdsim/"
 Ontology = "https://w3id.org/mds/sim/pxrd/"
 Repository = "https://github.com/cwru-sdle/pxrd-sim"
-Corpus = "https://osf.io/g364t/"
+Corpus = "https://doi.org/10.17605/OSF.IO/G364T"
 SPARQL = "https://pxrdsim-sparql-1011666496155.us-east1.run.app/sparql"
 
 [tool.setuptools.packages.find]

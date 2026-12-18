@@ -2,7 +2,7 @@
 
 This directory contains the scripts and summary outputs for the five evaluation suites (E1–E5) reported in the paper. Each script reads the released corpus (`--release`: `kgs/`, `patterns/`, `manifest.parquet`, `structures.parquet`) and the PXRD-Sim codebase and ontology (`--xrdsim` or `$XRDSIM_ROOT`), writing summary JSON/TSV files and per-structure Parquet tables to `results/<check>/`.
 
-Lightweight summary JSON and TSV files used for the paper's tables are committed under `results/`. The full corpus archives (KGs, diffractograms, manifest, and structures) are archived on OSF at https://osf.io/g364t/.
+Lightweight summary JSON and TSV files used for the paper's tables are committed under `results/`. The full corpus archives (KGs, diffractograms, manifest, and structures) are archived on OSF at https://doi.org/10.17605/OSF.IO/G364T.
 
 ## Evaluation Matrix
 

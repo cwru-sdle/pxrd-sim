@@ -13,7 +13,7 @@ and underlying structural, microstructural, and instrumental causes.
 
 - **Interactive Web Portal (Explore, Query, Build a Dataset, Download):** https://cwrusdle.bitbucket.io/pxrdsim/
 - **Ontology & Persistent Namespace:** https://w3id.org/mds/sim/pxrd/ (prefix `xrdsim:`)
-- **Released Corpus Archive (76,254 structures, 33.5 GB, SHA-256 verified):** https://osf.io/g364t/ (`pxrd-sim-corpus/`)
+- **Released Corpus Archive (76,254 structures, 33.5 GB, SHA-256 verified):** https://doi.org/10.17605/OSF.IO/G364T (`pxrd-sim-corpus/`)
 - **Public Read-Only SPARQL Endpoint (7.02 billion triples, QLever):** https://pxrdsim-sparql-1011666496155.us-east1.run.app/sparql
 
 ## Repository layout
@@ -179,4 +179,4 @@ artifacts (OWL 2 DL, blank-node free across all PXRD-Sim modules; persistent nam
   Von Dreele, *J. Appl. Cryst.* **46**, 544–549, 2013), which is not redistributed here.
 
 If you use PXRD-Sim in your work, please cite the software, ontology, and corpus using the metadata in
-[CITATION.cff](CITATION.cff) (released corpus archived on OSF at https://osf.io/g364t/).
+[CITATION.cff](CITATION.cff) (released corpus DOI: https://doi.org/10.17605/OSF.IO/G364T).

@@ -4,8 +4,9 @@ title: "PXRD-Sim: an ontology and causal knowledge graphs for simulated powder X
 version: 1.0.0
 date-released: 2026-11-24
 license: CC-BY-4.0                   # ontology + corpus; code: BSD-3-Clause (LICENSE)
+doi: 10.17605/OSF.IO/G364T
 url: "https://w3id.org/mds/sim/pxrd/"
-repository-artifact: "https://osf.io/g364t/"
+repository-artifact: "https://doi.org/10.17605/OSF.IO/G364T"
 repository-code: "https://github.com/cwru-sdle/pxrd-sim"
 keywords: [ontology, knowledge graph, powder X-ray diffraction, causal model, FAIR, materials science, GSAS-II, Materials Project]
 authors:

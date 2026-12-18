@@ -1,0 +1,93 @@
+# xrdsim <-> IUCr coreCIF / pdCIF data names (cif_core.dic 3.x, cif_pd.dic 2.x), v0.6
+# DDLm data names have no IRIs, so the match is recorded as a string annotation: no BFO category is
+# asserted for a CIF item, and the module can be loaded with BFO/CCO without changing any inference.
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xrdsim: <https://w3id.org/mds/sim/pxrd/> .
+
+<https://w3id.org/mds/sim/pxrd/cif-mapping> a owl:Ontology ;
+    rdfs:comment "xrdsim terms annotated with the coreCIF / pdCIF data names they correspond to." .
+
+xrdsim:cifExactMatch a owl:AnnotationProperty ; rdfs:label "CIF exact match" ; rdfs:subPropertyOf skos:notation ;
+    skos:definition "A coreCIF/pdCIF data name with the same meaning and unit (up to a stated scale)." .
+xrdsim:cifCloseMatch a owl:AnnotationProperty ; rdfs:label "CIF close match" ;
+    skos:definition "A coreCIF/pdCIF data name with nearly the same meaning; xrdsim:cifMatchNote says how they differ." .
+xrdsim:cifConflict a owl:AnnotationProperty ; rdfs:label "CIF conflict" ;
+    skos:definition "A coreCIF/pdCIF data name for the same quantity under a different convention; xrdsim:cifMatchNote gives the conversion." .
+xrdsim:cifMatchNote a owl:AnnotationProperty ; rdfs:label "CIF match note" .
+
+xrdsim:ObservedPeak xrdsim:cifCloseMatch "_pd_peak" ;
+    xrdsim:cifMatchNote "v0.6: one primary-line (K-alpha1) maximum, as pdCIF ties a peak to one wavelength_id; components and height shares have no pdCIF item" .
+xrdsim:apparentPosition xrdsim:cifExactMatch "_pd_peak.2theta_maximum" .
+xrdsim:apparentHeightCounts xrdsim:cifCloseMatch "_pd_peak.pk_height" ;
+    xrdsim:cifMatchNote "noise-free Bragg counts on the K-alpha2-stripped profile; pdCIF heights are on the processed-intensity scale" .
+xrdsim:apparentFWHMDeg xrdsim:cifExactMatch "_pd_peak.width_2theta" .
+xrdsim:integratedCounts xrdsim:cifCloseMatch "_pd_peak.intensity" ;
+    xrdsim:cifMatchNote "counts x deg" .
+xrdsim:wavelengthId xrdsim:cifExactMatch "_pd_peak.wavelength_id" ;
+    xrdsim:cifMatchNote "values Kalpha1 / single" .
+xrdsim:ofReflection xrdsim:cifCloseMatch "_pd_refln.peak_id" ;
+    xrdsim:cifMatchNote "pdCIF links a reflection to its peak; xrdsim links the component to the reflection" .
+xrdsim:DiffractionPeak xrdsim:cifCloseMatch "_refln" ;
+    xrdsim:cifMatchNote "one reflection record" .
+xrdsim:hIndex xrdsim:cifExactMatch "_refln.index_h" .
+xrdsim:kIndex xrdsim:cifExactMatch "_refln.index_k" .
+xrdsim:lIndex xrdsim:cifExactMatch "_refln.index_l" .
+xrdsim:hasMultiplicity xrdsim:cifExactMatch "_refln.symmetry_multiplicity" ;
+    xrdsim:cifMatchNote "definition aligned in v0.6" .
+xrdsim:dSpacingValue xrdsim:cifExactMatch "_refln.d_spacing" .
+xrdsim:hasStructureFactorSquared xrdsim:cifExactMatch "_refln.F_squared_calc" ;
+    xrdsim:cifMatchNote "definition aligned in v0.6; the static value is StaticStructureFactor" .
+xrdsim:hasLPFactor xrdsim:cifExactMatch "_refln.lp_factor" .
+xrdsim:atomicSpecies xrdsim:cifExactMatch "_atom_site.type_symbol" .
+xrdsim:fractionalX xrdsim:cifExactMatch "_atom_site.fract_x" .
+xrdsim:fractionalY xrdsim:cifExactMatch "_atom_site.fract_y" .
+xrdsim:fractionalZ xrdsim:cifExactMatch "_atom_site.fract_z" .
+xrdsim:wyckoffLetter xrdsim:cifExactMatch "_atom_site.Wyckoff_symbol" .
+xrdsim:siteSymmetry xrdsim:cifCloseMatch "_atom_site.site_symmetry_order" ;
+    xrdsim:cifMatchNote "xrdsim gives the point-group symbol (GSAS-II SytSym), CIF its order" .
+xrdsim:occupancyValue xrdsim:cifExactMatch "_atom_site.occupancy" .
+xrdsim:uIsoValue xrdsim:cifExactMatch "_atom_site.U_iso_or_equiv" ;
+    xrdsim:cifMatchNote "angstrom^2" .
+xrdsim:bIso xrdsim:cifExactMatch "_atom_site.B_iso_or_equiv" .
+xrdsim:siteMultiplicity xrdsim:cifExactMatch "_atom_site.site_symmetry_multiplicity" .
+xrdsim:LatticeParameterA xrdsim:cifExactMatch "_cell.length_a" .
+xrdsim:LatticeParameterB xrdsim:cifExactMatch "_cell.length_b" .
+xrdsim:LatticeParameterC xrdsim:cifExactMatch "_cell.length_c" .
+xrdsim:LatticeParameterAlpha xrdsim:cifExactMatch "_cell.angle_alpha" .
+xrdsim:LatticeParameterBeta xrdsim:cifExactMatch "_cell.angle_beta" .
+xrdsim:LatticeParameterGamma xrdsim:cifExactMatch "_cell.angle_gamma" .
+xrdsim:spaceGroupNumber xrdsim:cifExactMatch "_space_group.IT_number" .
+xrdsim:spaceGroupSymbol xrdsim:cifCloseMatch "_space_group.name_H-M_alt" ;
+    xrdsim:cifMatchNote "GSAS-II spelling" .
+xrdsim:belongsToCrystalSystem xrdsim:cifCloseMatch "_space_group.crystal_system" ;
+    xrdsim:cifMatchNote "object property to a CrystalSystem individual vs controlled string" .
+xrdsim:hasCenteringType xrdsim:cifCloseMatch "_space_group.centring_type" .
+xrdsim:Wavelength xrdsim:cifExactMatch "_diffrn_radiation_wavelength.value" ;
+    xrdsim:cifMatchNote "value of the primary line" .
+xrdsim:kAlpha2IntensityRatio xrdsim:cifCloseMatch "_diffrn_radiation_wavelength.wt" ;
+    xrdsim:cifMatchNote "ratio I(K-alpha2)/I(K-alpha1) vs per-line weights" .
+xrdsim:BeamPolarization xrdsim:cifConflict "_diffrn_radiation.polarisn_ratio" ;
+    xrdsim:cifMatchNote "GSAS-II polarization fraction (0.5 unpolarized) vs perpendicular/parallel ratio (1 unpolarized)" .
+xrdsim:LinearAbsorptionCoefficient xrdsim:cifCloseMatch "_exptl_absorpt.coefficient_mu" ;
+    xrdsim:cifMatchNote "xrdsim cm^-1, CIF mm^-1" .
+xrdsim:ZeroPointError xrdsim:cifCloseMatch "_pd_calib_xcoord.actual_2theta" ;
+    xrdsim:cifMatchNote "a constant offset vs a calibration table" .
+xrdsim:marchDollaseR xrdsim:cifExactMatch "_pd_pref_orient_March_Dollase.r" .
+xrdsim:marchDollaseAxisH xrdsim:cifExactMatch "_pd_pref_orient_March_Dollase.index_h" .
+xrdsim:marchDollaseAxisK xrdsim:cifExactMatch "_pd_pref_orient_March_Dollase.index_k" .
+xrdsim:marchDollaseAxisL xrdsim:cifExactMatch "_pd_pref_orient_March_Dollase.index_l" .
+xrdsim:weightFraction xrdsim:cifCloseMatch "_pd_phase_mass.percent" ;
+    xrdsim:cifMatchNote "fraction 0-1 vs percent" .
+xrdsim:phaseLabel xrdsim:cifCloseMatch "_pd_phase.id" .
+xrdsim:hasDebyeAmplitude xrdsim:cifExactMatch "_pd_background.debye_diffuse_amp" .
+xrdsim:hasDebyeDistance xrdsim:cifExactMatch "_pd_background.debye_diffuse_dist" .
+xrdsim:hasDebyeDisplacement xrdsim:cifExactMatch "_pd_background.debye_diffuse_displace" .
+xrdsim:points xrdsim:cifExactMatch "_pd_proc.number_of_points" .
+xrdsim:scanRange2ThetaMinDeg xrdsim:cifExactMatch "_pd_meas.2theta_range_min" .
+xrdsim:scanRange2ThetaMaxDeg xrdsim:cifExactMatch "_pd_meas.2theta_range_max" .
+xrdsim:scanStep2ThetaDeg xrdsim:cifExactMatch "_pd_meas.2theta_range_inc" .
+xrdsim:WeightedProfileRFactor xrdsim:cifCloseMatch "_refine_ls.wR_factor_all" ;
+    xrdsim:cifMatchNote "a refinement statistic" .
+xrdsim:standardUncertainty xrdsim:cifCloseMatch "(CIF s.u. attached to each item)" .

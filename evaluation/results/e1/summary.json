@@ -1,0 +1,99 @@
+[
+    {
+        "run": "core",
+        "exit": 0,
+        "consistent": "true",
+        "n_unsatisfiable": 0,
+        "seconds": 281
+    },
+    {
+        "run": "core_sg",
+        "exit": 0,
+        "consistent": "true",
+        "n_unsatisfiable": 0,
+        "seconds": 3193
+    },
+    {
+        "run": "core_sg_cif",
+        "exit": 0,
+        "consistent": "true",
+        "n_unsatisfiable": 0,
+        "seconds": 3165
+    },
+    {
+        "run": "core_sg_mds",
+        "consistent": "true",
+        "n_unsatisfiable": 0,
+        "seconds": 3902
+    },
+    {
+        "run": "signatures",
+        "check": "consistency",
+        "exit": 0,
+        "consistent": "true",
+        "seconds": 8
+    },
+    {
+        "run": "abox_mp-aaaaaaau",
+        "check": "consistency",
+        "exit": 0,
+        "consistent": "true",
+        "seconds": 5
+    },
+    {
+        "run": "abox_mp-aaaaacct",
+        "check": "consistency",
+        "exit": 0,
+        "consistent": "true",
+        "seconds": 7
+    },
+    {
+        "run": "abox_mp-aaaaanbp",
+        "check": "consistency",
+        "exit": 0,
+        "consistent": "true",
+        "seconds": 82
+    },
+    {
+        "run": "abox_mp-aaaaatgc",
+        "check": "consistency",
+        "exit": 0,
+        "consistent": "true",
+        "seconds": 10
+    },
+    {
+        "run": "abox_mp-aaabfoau",
+        "check": "consistency",
+        "exit": 0,
+        "consistent": "true",
+        "seconds": 11
+    },
+    {
+        "run": "abox_mp-aaabrbnw",
+        "check": "consistency",
+        "exit": 0,
+        "consistent": "true",
+        "seconds": 60
+    },
+    {
+        "run": "abox_mp-aaackqkl",
+        "check": "consistency",
+        "exit": 0,
+        "consistent": "true",
+        "seconds": 13
+    },
+    {
+        "run": "abox_mp-aaacpinl",
+        "check": "consistency",
+        "exit": 0,
+        "consistent": "true",
+        "seconds": 11
+    },
+    {
+        "run": "abox_mp-aaacpnzf",
+        "check": "consistency",
+        "exit": 0,
+        "consistent": "true",
+        "seconds": 6
+    }
+]

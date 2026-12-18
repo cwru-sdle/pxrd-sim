@@ -1,0 +1,98 @@
+# Parameter variation ranges for dataset recipes (make_dataset.py).
+# Any cause omitted from a recipe remains fixed at its canonical value in specs/mp_B_base.yaml
+# and the material's own spec.
+#
+#   default   typical laboratory specimen range
+#   limits    widest validated range checked against GSAS-II; wider bounds
+#             can still be run with `make_dataset.py --allow-outside-limits`
+#   scale     sampling distribution: lin (uniform) or log (log-uniform)
+#
+# Lattice variation: each independent cell parameter (a_ref, ..., gamma_ref) is perturbed
+# independently (lengths as fractional change, angles in degrees) while preserving crystal
+# system metric constraints (e.g. a cubic cell varies only a_ref).
+
+causes:
+  size_um:
+    label: Crystallite size
+    unit: um
+    scale: log
+    default: [0.02, 0.5]
+    limits: [0.01, 2.0]
+    hint: Size broadening; above about 200 nm it falls below the instrument resolution.
+  size_mx:
+    label: Size broadening, Lorentzian fraction
+    unit: dimensionless
+    scale: lin
+    default: [0.0, 1.0]
+    limits: [0.0, 1.0]
+  mustrain:
+    label: Microstrain
+    unit: GSAS-II microstrain (1e-6)
+    scale: lin
+    default: [0.0, 3000.0]
+    limits: [0.0, 5000.0]
+    hint: Strain broadening, tan θ dependence.
+  mustrain_mx:
+    label: Strain broadening, Lorentzian fraction
+    unit: dimensionless
+    scale: lin
+    default: [0.0, 1.0]
+    limits: [0.0, 1.0]
+  T_C:
+    label: Sample temperature
+    unit: degC
+    scale: lin
+    default: [25.0, 300.0]
+    limits: [-173.0, 600.0]
+    hint: Acts through the Debye-Waller factor and thermal diffuse scattering only; the cell does not expand (vary the lattice for that).
+  zero:
+    label: Zero-point error
+    unit: deg 2theta
+    scale: lin
+    default: [-0.05, 0.05]
+    limits: [-0.1, 0.1]
+    hint: Shifts every peak by the same angle.
+  disp:
+    label: Sample displacement
+    unit: um
+    scale: lin
+    default: [-100.0, 100.0]
+    limits: [-200.0, 200.0]
+    hint: Shift that changes with angle (cos θ).
+  shl:
+    label: Axial divergence (S+H)/L
+    unit: dimensionless
+    scale: lin
+    default: [0.005, 0.03]
+    limits: [0.002, 0.05]
+    hint: Low-angle peak asymmetry.
+  counts_max:
+    label: Exposure (counts at the strongest peak)
+    unit: counts
+    scale: log
+    default: [1000.0, 1000000.0]
+    limits: [1000.0, 10000000.0]
+    hint: Sets the counting noise; weak peaks drop below it at low exposure.
+  bkg_air:
+    label: Air scatter level
+    unit: fraction of the strongest Bragg point
+    scale: lin
+    default: [0.0, 0.01]
+    limits: [0.0, 0.02]
+
+lattice:
+  lengths:
+    label: Lattice lengths (a, b, c)
+    unit: relative to the reference cell
+    default: [-0.02, 0.02]
+    limits: [-0.05, 0.05]
+  angles:
+    label: Lattice angles (alpha, beta, gamma) where free
+    unit: deg from the reference cell
+    default: [-1.0, 1.0]
+    limits: [-3.0, 3.0]
+
+grid:
+  limits: [18.0, 120.0]       # calibrated 2theta range of the instrument profile (mp_B_base.yaml)
+  default: [18.0, 120.0, 0.01]
+  max_points: 200000

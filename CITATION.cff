@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use the PXRD-Sim ontology, knowledge graphs or corpus, please cite the paper and the dataset."
+title: "PXRD-Sim: an ontology and causal knowledge graphs for simulated powder X-ray diffraction"
+version: 1.0.0
+date-released: 2026-11-24
+license: CC-BY-4.0                   # ontology + corpus; code: BSD-3-Clause (LICENSE)
+url: "https://w3id.org/mds/sim/pxrd/"
+repository-artifact: "https://osf.io/g364t/"
+repository-code: "https://github.com/cwru-sdle/pxrd-sim"
+keywords: [ontology, knowledge graph, powder X-ray diffraction, causal model, FAIR, materials science, GSAS-II, Materials Project]
+authors:
+  - family-names: Mehdi
+    given-names: Redad
+    email: mxm1684@case.edu
+    affiliation: "Case Western Reserve University"
+    orcid: "https://orcid.org/0000-0002-0593-5222"
+  - family-names: Willard
+    given-names: Matthew A.
+    affiliation: "Case Western Reserve University"
+    orcid: "https://orcid.org/0000-0001-5052-8012"
+  - family-names: Ernst
+    given-names: Frank
+    affiliation: "Case Western Reserve University"
+    orcid: "https://orcid.org/0000-0002-4823-2041"
+  - family-names: French
+    given-names: Roger H.
+    affiliation: "Case Western Reserve University"
+    orcid: "https://orcid.org/0000-0002-6162-0532"
+  - family-names: Dernek
+    given-names: Ozan
+    affiliation: "Case Western Reserve University"
+    orcid: "https://orcid.org/0000-0002-5071-9684"
+references:
+  - type: article
+    title: "Commentary: The Materials Project: A materials genome approach to accelerating materials innovation"
+    authors: [{family-names: Jain, given-names: Anubhav}, {name: "et al."}]
+    journal: "APL Materials"
+    volume: 1
+    start: "011002"
+    year: 2013
+    doi: 10.1063/1.4812323
+  - type: article
+    title: "GSAS-II: the genesis of a modern open-source all purpose crystallography software package"
+    authors: [{family-names: Toby, given-names: Brian H.}, {family-names: Von Dreele, given-names: Robert B.}]
+    journal: "Journal of Applied Crystallography"
+    volume: 46
+    start: 544
+    end: 549
+    year: 2013
+    doi: 10.1107/S0021889813003531

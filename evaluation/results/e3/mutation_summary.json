@@ -1,0 +1,275 @@
+{
+ "baseline_false_alarms": 0,
+ "errors": [],
+ "kgs": 100,
+ "kill_rate_detectable": 1.0,
+ "operators": {
+  "M01_position_out_of_range": {
+   "applied": 100,
+   "by_closure": 100,
+   "by_shacl": 100,
+   "by_signature": 0,
+   "expected": "PositionRange, PositionClosure",
+   "judge_errors": 0,
+   "killed": 100,
+   "mutation": "2-theta of a reflection set to 200 deg",
+   "shapes": [
+    "PositionClosure",
+    "perty shape on https://w3id.org/mds/sim/pxrd/hasValue"
+   ]
+  },
+  "M02_shift_magnitude": {
+   "applied": 100,
+   "by_closure": 100,
+   "by_shacl": 100,
+   "by_signature": 0,
+   "expected": "ZeroShiftValue, PositionClosure",
+   "judge_errors": 0,
+   "killed": 100,
+   "mutation": "zero-point shift of one reflection changed",
+   "shapes": [
+    "PositionClosure",
+    "ZeroShiftValue"
+   ]
+  },
+  "M03_d_spacing": {
+   "applied": 100,
+   "by_closure": 0,
+   "by_shacl": 100,
+   "by_signature": 0,
+   "expected": "HKLDConsistency",
+   "judge_errors": 0,
+   "killed": 100,
+   "mutation": "d-spacing of one reflection scaled by 1.01",
+   "shapes": [
+    "HKLDConsistency"
+   ]
+  },
+  "M04_miller_indices": {
+   "applied": 100,
+   "by_closure": 0,
+   "by_shacl": 100,
+   "by_signature": 0,
+   "expected": "HKLDConsistency",
+   "judge_errors": 0,
+   "killed": 100,
+   "mutation": "h of one reflection incremented",
+   "shapes": [
+    "HKLDConsistency"
+   ]
+  },
+  "M05_multiplicity_factor": {
+   "applied": 100,
+   "by_closure": 100,
+   "by_shacl": 100,
+   "by_signature": 0,
+   "expected": "MultiplicityFactorValue, C-int",
+   "judge_errors": 0,
+   "killed": 100,
+   "mutation": "multiplicity factor != multiplicity",
+   "shapes": [
+    "MultiplicityFactorValue"
+   ]
+  },
+  "M06_drop_component": {
+   "applied": 100,
+   "by_closure": 100,
+   "by_shacl": 100,
+   "by_signature": 0,
+   "expected": "share sum, ReflectionInObservedPeak",
+   "judge_errors": 0,
+   "killed": 100,
+   "mutation": "one component removed from a multi-reflection peak",
+   "shapes": [
+    "ObservedPeakShape"
+   ]
+  },
+  "M07_visibility_flip": {
+   "applied": 100,
+   "by_closure": 0,
+   "by_shacl": 100,
+   "by_signature": 0,
+   "expected": "ObservedPeakShape",
+   "judge_errors": 0,
+   "killed": 100,
+   "mutation": "visibleAboveNoise flipped",
+   "shapes": [
+    "ObservedPeakShape"
+   ]
+  },
+  "M08_negative_size": {
+   "applied": 100,
+   "by_closure": 0,
+   "by_shacl": 100,
+   "by_signature": 0,
+   "expected": "SizeShape",
+   "judge_errors": 0,
+   "killed": 100,
+   "mutation": "crystallite size made negative",
+   "shapes": [
+    "perty shape on https://w3id.org/mds/sim/pxrd/hasValue"
+   ]
+  },
+  "M09_occupancy": {
+   "applied": 100,
+   "by_closure": 0,
+   "by_shacl": 100,
+   "by_signature": 0,
+   "expected": "AtomSiteShape, OccupancyShape",
+   "judge_errors": 0,
+   "killed": 100,
+   "mutation": "site occupancy 1.5",
+   "shapes": [
+    "shape on https://w3id.org/mds/sim/pxrd/occupancyValue"
+   ]
+  },
+  "M10_absent_intensity": {
+   "applied": 2,
+   "by_closure": 2,
+   "by_shacl": 2,
+   "by_signature": 0,
+   "expected": "ZeroIntensityShape",
+   "judge_errors": 0,
+   "killed": 2,
+   "mutation": "zero-|F| reflection given intensity",
+   "shapes": [
+    "ZeroIntensityShape"
+   ]
+  },
+  "M11_drop_checksum": {
+   "applied": 100,
+   "by_closure": 0,
+   "by_shacl": 100,
+   "by_signature": 0,
+   "expected": "GenerationShape",
+   "judge_errors": 0,
+   "killed": 100,
+   "mutation": "an input file's SHA-256 removed",
+   "shapes": [
+    "roperty shape on https://w3id.org/mds/sim/pxrd/sha256",
+    "used"
+   ]
+  },
+  "M12_gaussian_contribution": {
+   "applied": 100,
+   "by_closure": 100,
+   "by_shacl": 100,
+   "by_signature": 0,
+   "expected": "GaussianClosure, C-sig",
+   "judge_errors": 0,
+   "killed": 100,
+   "mutation": "instrumental Gaussian variance x1.1",
+   "shapes": [
+    "GaussianClosure"
+   ]
+  },
+  "M13_intensity_factor": {
+   "applied": 100,
+   "by_closure": 100,
+   "by_shacl": 0,
+   "by_signature": 0,
+   "expected": "C-int (product; not expressible in SHACL)",
+   "judge_errors": 0,
+   "killed": 100,
+   "mutation": "Lorentz factor x1.1",
+   "shapes": []
+  },
+  "M14_kalpha2_elsewhere": {
+   "applied": 100,
+   "by_closure": 100,
+   "by_shacl": 100,
+   "by_signature": 0,
+   "expected": "ObservedPeakShape, ReflectionInOnePeak",
+   "judge_errors": 0,
+   "killed": 100,
+   "mutation": "a K-alpha2 component moved to another peak",
+   "shapes": [
+    "ObservedPeakShape",
+    "ReflectionInOnePeak"
+   ]
+  },
+  "M15_dominant_nonmember": {
+   "applied": 100,
+   "by_closure": 0,
+   "by_shacl": 100,
+   "by_signature": 0,
+   "expected": "ObservedPeakShape",
+   "judge_errors": 0,
+   "killed": 100,
+   "mutation": "dominant reflection not a member",
+   "shapes": [
+    "ObservedPeakShape"
+   ]
+  },
+  "M16_kg_version": {
+   "applied": 100,
+   "by_closure": 0,
+   "by_shacl": 100,
+   "by_signature": 0,
+   "expected": "PatternShape",
+   "judge_errors": 0,
+   "killed": 100,
+   "mutation": "kgVersion changed",
+   "shapes": [
+    "erty shape on https://w3id.org/mds/sim/pxrd/kgVersion"
+   ]
+  },
+  "M17_drop_observable": {
+   "applied": 100,
+   "by_closure": 100,
+   "by_shacl": 100,
+   "by_signature": 0,
+   "expected": "PeakShape",
+   "judge_errors": 0,
+   "killed": 100,
+   "mutation": "Lorentzian width observable removed",
+   "shapes": [
+    " shape on https://w3id.org/mds/sim/pxrd/hasObservable"
+   ]
+  },
+  "M18_gsas_row_fc2": {
+   "applied": 100,
+   "by_closure": 100,
+   "by_shacl": 0,
+   "by_signature": 0,
+   "expected": "C-int (vs GSAS-II row)",
+   "judge_errors": 0,
+   "killed": 100,
+   "mutation": "GSAS-II Fc^2 x1.05 in the reflection row",
+   "shapes": []
+  },
+  "M19_share_redistribution": {
+   "applied": 100,
+   "by_closure": 0,
+   "by_shacl": 0,
+   "by_signature": 0,
+   "expected": "undetectable",
+   "judge_errors": 0,
+   "killed": 0,
+   "mutation": "component shares moved between members (sum kept)",
+   "shapes": []
+  },
+  "M20_apparent_position": {
+   "applied": 100,
+   "by_closure": 0,
+   "by_shacl": 0,
+   "by_signature": 0,
+   "expected": "undetectable",
+   "judge_errors": 0,
+   "killed": 0,
+   "mutation": "apparent maximum moved inside the support",
+   "shapes": []
+  },
+  "M21_cause_value": {
+   "applied": 100,
+   "by_closure": 0,
+   "by_shacl": 0,
+   "by_signature": 0,
+   "expected": "undetectable",
+   "judge_errors": 0,
+   "killed": 0,
+   "mutation": "microstrain value doubled, widths kept",
+   "shapes": []
+  }
+ }
+}

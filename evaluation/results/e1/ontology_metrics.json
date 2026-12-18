@@ -1,0 +1,89 @@
+{
+ "cif_mapping": {
+  "matches": {
+   "cifCloseMatch": 16,
+   "cifConflict": 1,
+   "cifExactMatch": 38
+  },
+  "terms_matched": 55,
+  "terms_matched_by_kind": {
+   "annotation_properties": 0,
+   "classes": 13,
+   "datatype_properties": 39,
+   "named_individuals": 0,
+   "object_properties": 3
+  }
+ },
+ "counts": {
+  "annotation_properties": 12,
+  "classes": 323,
+  "datatype_properties": 199,
+  "named_individuals": 45,
+  "object_properties": 83
+ },
+ "documentation": {
+  "annotation_properties": {
+   "definition": 12,
+   "label": 12,
+   "n": 12
+  },
+  "classes": {
+   "definition": 323,
+   "label": 323,
+   "n": 323
+  },
+  "datatype_properties": {
+   "definition": 199,
+   "label": 199,
+   "n": 199
+  },
+  "named_individuals": {
+   "definition": 45,
+   "label": 45,
+   "n": 45
+  },
+  "object_properties": {
+   "definition": 83,
+   "label": 83,
+   "n": 83
+  }
+ },
+ "header": {
+  "abstract": "XRDSim describes simulated powder X-ray diffraction patterns as causal knowledge graphs. Each observed peak is linked to the reflections it is made of; each reflection's position, Gaussian and Lorentzian widths and integrated intensity are decomposed into mechanism contributions (shifts, broadenings, intensity factors), each caused by a simulated quantity (crystal structure, microstructure, instrument, exposure) and governed by a named physical law. Simulated values are information content entities, aligned to BFO 2020 and CCO, mapped to coreCIF/pdCIF and MDS-Onto.",
+  "comment": "Ontology for simulating polycrystalline powder X-ray diffraction patterns and encoding causal knowledge graphs that explain each pattern feature in terms of microstructural and instrumental causes.",
+  "created": "2026-01-01",
+  "creator": "https://orcid.org/0000-0002-6162-0532",
+  "description": "Vocabulary for simulated (and measured) powder X-ray diffraction patterns as causal knowledge graphs: what each reflection's position, widths and intensity are made of, which cause produced each contribution, and the observed peaks an analyst would report. Simulated values are information content entities (SimulatedX), not qualities of a real specimen.",
+  "imports": "https://www.commoncoreontologies.org/CommonCoreOntologiesMerged",
+  "label": "XRD Powder Diffraction Simulation & Causal KG Ontology",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "modified": "2026-11-24",
+  "preferredNamespacePrefix": "xrdsim",
+  "preferredNamespaceUri": "https://w3id.org/mds/sim/pxrd/",
+  "priorVersion": "https://w3id.org/mds/sim/pxrd/0.8.1",
+  "publisher": "SDLE Research Center, Case Western Reserve University",
+  "rights": "Ontology and knowledge graphs: CC BY 4.0. Software: BSD 3-Clause. Crystal structures from the Materials Project (CC BY 4.0).",
+  "seeAlso": "https://w3id.org/mds/sim/pxrd/shapes",
+  "source": "https://next-gen.materialsproject.org/",
+  "term_status": "stable",
+  "title": "XRDSim: powder X-ray diffraction simulation and causal knowledge-graph ontology",
+  "versionIRI": "https://w3id.org/mds/sim/pxrd/1.0.0",
+  "versionInfo": "1.0.0"
+ },
+ "mds_alignment": {
+  "closeMatch": 4,
+  "equivalentClass": 25,
+  "subPropertyOf": 1
+ },
+ "namespace": "https://w3id.org/mds/sim/pxrd/",
+ "spacegroup_module_triples": 24831,
+ "triples": 6315,
+ "upper_alignment": {
+  "cco_loaded": true,
+  "classes": 323,
+  "n_not_reaching_BFO": 0,
+  "not_reaching_BFO": [],
+  "reaches_BFO": 323,
+  "reaches_CCO": 246
+ }
+}

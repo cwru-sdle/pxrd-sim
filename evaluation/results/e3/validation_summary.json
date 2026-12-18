@@ -1,0 +1,57 @@
+{
+ "closure_fails": {},
+ "closure_ok": 500,
+ "closure_worst": {
+  "gam_rel": 6.409743002987021e-16,
+  "int_g2_rel": 1.225686473423296e-15,
+  "int_rel": 1.2467373616665486e-15,
+  "n_floor": 0.0,
+  "n_lines": 4518.0,
+  "n_observed_peaks": 224.0,
+  "n_refl": 2259.0,
+  "obs_area_rel": 5.709986787927833e-15,
+  "obs_height_share_err": 0.0,
+  "obs_share_err": 1.6653345369377348e-15,
+  "pos_chain": 4.263256414560601e-14,
+  "pos_residual_deg": 0.0,
+  "pos_vs_g2": 0.0,
+  "sig_rel": 1.8847410682316738e-15
+ },
+ "n": 500,
+ "n_read_errors": 0,
+ "pyshacl_equivalence": [
+  {
+   "kg": "mp-aaaaaalr.jsonld.gz",
+   "n_fast": 0,
+   "n_ref": 0,
+   "same": true,
+   "t_fast": 17.0717556104064,
+   "t_pyshacl": 160.64663910865784
+  },
+  {
+   "kg": "mp-aaaaaawc.jsonld.gz",
+   "n_fast": 0,
+   "n_ref": 0,
+   "same": true,
+   "t_fast": 3.2706907242536545,
+   "t_pyshacl": 36.63423281162977
+  },
+  {
+   "kg": "mp-aaaaabat.jsonld.gz",
+   "n_fast": 0,
+   "n_ref": 0,
+   "same": true,
+   "t_fast": 1.749131515622139,
+   "t_pyshacl": 15.631207719445229
+  }
+ ],
+ "read_errors": [],
+ "seconds_per_kg_median": 32.91988144814968,
+ "shacl_conform": 500,
+ "signature_ok": 500,
+ "triples_max": 816437,
+ "triples_median": 54528.5,
+ "triples_total": 48987527,
+ "violations_by_shape": {},
+ "wall_seconds": 1128.6566967964172
+}

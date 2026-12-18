@@ -1,0 +1,88 @@
+# xrdsim <-> MDS-Onto (X-ray module 1.0.0) alignment, v0.6
+# Separate module: the core does not import it. Every axiom below was checked with HermiT
+# (MDS X-ray + xrdsim + BFO 2020 + CCO merged + representative KGs: consistent; see mds_compat.py).
+# Class pairs: same normalized label AND same BFO top category in both ontologies.
+# Not aligned: xrdsim:PolarizationEffect (a quality) vs mds:PolarizationFactor (an information entity).
+# v0.6: xrdsim places pattern features (peaks, peak positions and intensities, R factors) under
+# information content entity: they are features of a data set, measured or simulated. MDS-Onto places
+# DiffractionPeak under immaterial entity and PeakIntensity, PeakPosition2Theta, WeightedProfileRFactor
+# under quality, so those four are skos:closeMatch (same meaning, different BFO category) rather than
+# owl:equivalentClass, which would make them unsatisfiable (BFO: GDC and SDC are disjoint).
+# Simulated values of MDS quality classes are xrdsim:SimulatedX (xrdsim:simulatesQualityType X).
+@prefix owl:    <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos:   <http://www.w3.org/2004/02/skos/core#> .
+@prefix obo:    <http://purl.obolibrary.org/obo/> .
+@prefix xrdsim: <https://w3id.org/mds/sim/pxrd/> .
+@prefix mds:    <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#> .
+
+<https://w3id.org/mds/sim/pxrd/mds-alignment> a owl:Ontology ;
+    rdfs:comment "Equivalences between xrdsim and MDS-Onto classes, and xrdsim relations placed under the BFO/CCO relations MDS-Onto uses." .
+
+
+# ---- declarations (the module is self-contained: it parses on its own)
+xrdsim:qualityOf a owl:ObjectProperty .
+obo:BFO_0000197 a owl:ObjectProperty .
+<https://w3id.org/mds/sim/pxrd/BodyCenteredCubic> a owl:Class . <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#BodyCenteredCubic> a owl:Class .
+<https://w3id.org/mds/sim/pxrd/BraggsLaw> a owl:Class . <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#BraggsLaw> a owl:Class .
+<https://w3id.org/mds/sim/pxrd/ChemicalFormula> a owl:Class . <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#ChemicalFormula> a owl:Class .
+<https://w3id.org/mds/sim/pxrd/Concentration> a owl:Class . <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#Concentration> a owl:Class .
+<https://w3id.org/mds/sim/pxrd/CrystalStructure> a owl:Class . <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#CrystalStructure> a owl:Class .
+<https://w3id.org/mds/sim/pxrd/CrystallinePhase> a owl:Class . <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#CrystallinePhase> a owl:Class .
+<https://w3id.org/mds/sim/pxrd/CrystalliteSize> a owl:Class . <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#CrystalliteSize> a owl:Class .
+<https://w3id.org/mds/sim/pxrd/DiffractionLineProfileAnalysis> a owl:Class . <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#DiffractionLineProfileAnalysis> a owl:Class .
+<https://w3id.org/mds/sim/pxrd/DislocationDensity> a owl:Class . <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#DislocationDensity> a owl:Class .
+<https://w3id.org/mds/sim/pxrd/GoverningLaw> a owl:Class . <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GoverningLaw> a owl:Class .
+<https://w3id.org/mds/sim/pxrd/HexagonalClosePacked> a owl:Class . <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#HexagonalClosePacked> a owl:Class .
+<https://w3id.org/mds/sim/pxrd/InterplanarSpacing> a owl:Class . <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#InterplanarSpacing> a owl:Class .
+<https://w3id.org/mds/sim/pxrd/LatticeParameter> a owl:Class . <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#LatticeParameter> a owl:Class .
+<https://w3id.org/mds/sim/pxrd/LatticeParameterA> a owl:Class . <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#LatticeParameterA> a owl:Class .
+<https://w3id.org/mds/sim/pxrd/LatticeParameterC> a owl:Class . <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#LatticeParameterC> a owl:Class .
+<https://w3id.org/mds/sim/pxrd/LeverRule> a owl:Class . <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#LeverRule> a owl:Class .
+<https://w3id.org/mds/sim/pxrd/Microstrain> a owl:Class . <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#Microstrain> a owl:Class .
+<https://w3id.org/mds/sim/pxrd/MillerIndices> a owl:Class . <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#MillerIndices> a owl:Class .
+<https://w3id.org/mds/sim/pxrd/Monochromator> a owl:Class . <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#Monochromator> a owl:Class .
+<https://w3id.org/mds/sim/pxrd/PhaseFraction> a owl:Class . <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#PhaseFraction> a owl:Class .
+<https://w3id.org/mds/sim/pxrd/RietveldRefinement> a owl:Class . <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#RietveldRefinement> a owl:Class .
+<https://w3id.org/mds/sim/pxrd/SinglePeakFitting> a owl:Class . <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#SinglePeakFitting> a owl:Class .
+<https://w3id.org/mds/sim/pxrd/ThermalExpansionRelation> a owl:Class . <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#ThermalExpansionRelation> a owl:Class .
+<https://w3id.org/mds/sim/pxrd/UnitCell> a owl:Class . <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#UnitCell> a owl:Class .
+<https://w3id.org/mds/sim/pxrd/VegardsLaw> a owl:Class . <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#VegardsLaw> a owl:Class .
+<https://w3id.org/mds/sim/pxrd/DiffractionPeak> a owl:Class . <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#DiffractionPeak> a owl:Class .
+<https://w3id.org/mds/sim/pxrd/PeakIntensity> a owl:Class . <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#PeakIntensity> a owl:Class .
+<https://w3id.org/mds/sim/pxrd/PeakPosition2Theta> a owl:Class . <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#PeakPosition2Theta> a owl:Class .
+<https://w3id.org/mds/sim/pxrd/WeightedProfileRFactor> a owl:Class . <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#WeightedProfileRFactor> a owl:Class .
+
+# ---- relations
+xrdsim:qualityOf rdfs:subPropertyOf obo:BFO_0000197 .   # inheres in
+
+# ---- classes
+xrdsim:BodyCenteredCubic owl:equivalentClass mds:BodyCenteredCubic .
+xrdsim:BraggsLaw owl:equivalentClass mds:BraggsLaw .
+xrdsim:ChemicalFormula owl:equivalentClass mds:ChemicalFormula .
+xrdsim:Concentration owl:equivalentClass mds:Concentration .
+xrdsim:CrystalStructure owl:equivalentClass mds:CrystalStructure .
+xrdsim:CrystallinePhase owl:equivalentClass mds:CrystallinePhase .
+xrdsim:CrystalliteSize owl:equivalentClass mds:CrystalliteSize .
+xrdsim:DiffractionLineProfileAnalysis owl:equivalentClass mds:DiffractionLineProfileAnalysis .
+xrdsim:DiffractionPeak skos:closeMatch mds:DiffractionPeak .
+xrdsim:DislocationDensity owl:equivalentClass mds:DislocationDensity .
+xrdsim:GoverningLaw owl:equivalentClass mds:GoverningLaw .
+xrdsim:HexagonalClosePacked owl:equivalentClass mds:HexagonalClosePacked .
+xrdsim:InterplanarSpacing owl:equivalentClass mds:InterplanarSpacing .
+xrdsim:LatticeParameter owl:equivalentClass mds:LatticeParameter .
+xrdsim:LatticeParameterA owl:equivalentClass mds:LatticeParameterA .
+xrdsim:LatticeParameterC owl:equivalentClass mds:LatticeParameterC .
+xrdsim:LeverRule owl:equivalentClass mds:LeverRule .
+xrdsim:Microstrain owl:equivalentClass mds:Microstrain .
+xrdsim:MillerIndices owl:equivalentClass mds:MillerIndices .
+xrdsim:Monochromator owl:equivalentClass mds:Monochromator .
+xrdsim:PeakIntensity skos:closeMatch mds:PeakIntensity .
+xrdsim:PeakPosition2Theta skos:closeMatch mds:PeakPosition2Theta .
+xrdsim:PhaseFraction owl:equivalentClass mds:PhaseFraction .
+xrdsim:RietveldRefinement owl:equivalentClass mds:RietveldRefinement .
+xrdsim:SinglePeakFitting owl:equivalentClass mds:SinglePeakFitting .
+xrdsim:ThermalExpansionRelation owl:equivalentClass mds:ThermalExpansionRelation .
+xrdsim:UnitCell owl:equivalentClass mds:UnitCell .
+xrdsim:VegardsLaw owl:equivalentClass mds:VegardsLaw .
+xrdsim:WeightedProfileRFactor skos:closeMatch mds:WeightedProfileRFactor .

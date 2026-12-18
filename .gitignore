@@ -1,0 +1,30 @@
+# Python build and cache artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Generated specs, CIFs, corpora, and simulation outputs
+specs/mp/
+cifs/mp/
+corpus/
+out/
+*.gpx
+*.part
+*.log
+
+# Downloaded external ontologies and reasoner tools for E1
+evaluation/e1_ontology/imports/*.jar
+evaluation/e1_ontology/imports/*.owl
+evaluation/e1_ontology/imports/*.ttl
+evaluation/e1_ontology/imports/*.class
+evaluation/e1_ontology/imports/bfo2020/
+
+# OS artifacts
+.DS_Store

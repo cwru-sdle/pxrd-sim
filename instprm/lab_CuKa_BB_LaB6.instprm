@@ -1,0 +1,16 @@
+#GSAS-II instrument parameter file; LaB6-calibrated lab Cu Ka Bragg-Brentano (provenance in lab_CuKa_BB_LaB6.provenance.md)
+Type:PXC
+Lam1:1.540593
+Lam2:1.544414
+I(L2)/I(L1):0.4869
+Zero:0.0
+Polariz.:0.5
+Azimuth:0.0
+U:3.6007
+V:-5.7863
+W:5.2763
+X:2.8179
+Y:0.3878
+Z:0.0
+SH/L:0.01571
+Bank:1.0

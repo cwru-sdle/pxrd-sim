@@ -1,0 +1,38 @@
+{
+ "cell_mismatch_gt_1e-4": 0,
+ "d_maxrel_max": 1.959925209689277e-08,
+ "edge_extra_total": 0,
+ "edge_missing_total": 0,
+ "errors": [],
+ "extra_total": 0,
+ "gsas": {
+  "F2_maxdiff_of_max_p99": 0.0014210207688248337,
+  "F2_rel_strong_max_p50": 5.6334193968041166e-05,
+  "F2_rel_strong_max_p99": 0.008662972944163575,
+  "F2_rel_strong_median_p50": 1.801041530406862e-05,
+  "wilson_ratio_p01_p50_p99": [
+   0.8929191379164383,
+   0.9928062857569195,
+   1.0664219784569402
+  ],
+  "zero_disagree_total": 0
+ },
+ "missing_total": 0,
+ "multiplicity_mismatch_structures": 0,
+ "n": 1000,
+ "n_errors": 0,
+ "reflection_sets_identical": 1000,
+ "xraydb": {
+  "F2_maxdiff_of_max_p99": 0.011374505073422537,
+  "F2_rel_strong_max_p50": 0.016206144473314484,
+  "F2_rel_strong_max_p99": 0.037815302629681795,
+  "F2_rel_strong_median_p50": 0.00819658405348294,
+  "wilson_ratio_p01_p50_p99": [
+   0.9015916828003759,
+   0.9995543531378122,
+   1.0741706977805239
+  ],
+  "zero_disagree_total": 0
+ },
+ "zero_reflections_total": 145
+}

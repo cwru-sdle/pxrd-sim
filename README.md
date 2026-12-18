@@ -14,7 +14,6 @@ and underlying structural, microstructural, and instrumental causes.
 - **Interactive Web Portal (Explore, Query, Build a Dataset, Download):** https://cwrusdle.bitbucket.io/pxrdsim/
 - **Ontology & Persistent Namespace:** https://w3id.org/mds/sim/pxrd/ (prefix `xrdsim:`)
 - **Released Corpus Archive (76,254 structures, 33.5 GB, SHA-256 verified):** https://doi.org/10.17605/OSF.IO/G364T (`pxrd-sim-corpus/`)
-- **Public Read-Only SPARQL Endpoint (7.02 billion triples, QLever):** https://pxrdsim-sparql-1011666496155.us-east1.run.app/sparql
 
 ## Repository layout
 

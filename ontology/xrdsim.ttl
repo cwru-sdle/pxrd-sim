@@ -21,6 +21,8 @@ obo:IAO_0000115 a owl:AnnotationProperty ;
 
 dcterms:abstract a owl:AnnotationProperty .
 
+dcterms:bibliographicCitation a owl:AnnotationProperty .
+
 dcterms:created a owl:AnnotationProperty .
 
 dcterms:creator a owl:AnnotationProperty .
@@ -30,6 +32,8 @@ dcterms:description a owl:AnnotationProperty .
 dcterms:license a owl:AnnotationProperty .
 
 dcterms:modified a owl:AnnotationProperty .
+
+dcterms:provenance a owl:AnnotationProperty .
 
 dcterms:publisher a owl:AnnotationProperty .
 
@@ -133,7 +137,7 @@ mds:inDomain a owl:AnnotationProperty ;
 
 mdsdom:Simulation a owl:Class ;
     rdfs:label "Simulation"@en ;
-    skos:definition "A domain concerned with physics-based computational simulation of materials properties and characterization measurements."@en .
+    skos:definition "A domain concerned with physics-based computational modeling of materials properties and characterization measurements."@en .
 
 mdsdom:PXRD a owl:Class ;
     rdfs:label "Powder X-ray Diffraction (PXRD)"@en ;
@@ -145,6 +149,7 @@ mdsdom:PXRD a owl:Class ;
 xrdsim: a owl:Ontology ;
     rdfs:label "XRD Powder Diffraction Simulation & Causal KG Ontology"@en ;
     dcterms:abstract "XRDSim describes simulated powder X-ray diffraction patterns as causal knowledge graphs. Each observed peak is linked to the reflections it is made of; each reflection's position, Gaussian and Lorentzian widths and integrated intensity are decomposed into mechanism contributions (shifts, broadenings, intensity factors), each caused by a simulated quantity (crystal structure, microstructure, instrument, exposure) and governed by a named physical law. Simulated values are information content entities, aligned to BFO 2020 and CCO, mapped to coreCIF/pdCIF and MDS-Onto."@en ;
+    dcterms:bibliographicCitation "Mehdi, R., Willard, M. A., Ernst, F., French, R. H., & Dernek, O. (2026). PXRD-Sim: An ontology and causal knowledge graphs for simulated powder X-ray diffraction (v1.0.0). https://w3id.org/mds/sim/pxrd/ ; https://github.com/cwru-sdle/pxrd-sim"@en ;
     dcterms:created "2026-01-01"^^xsd:date ;
     dcterms:creator <https://orcid.org/0000-0001-5052-8012>,
         <https://orcid.org/0000-0002-0593-5222>,
@@ -153,8 +158,10 @@ xrdsim: a owl:Ontology ;
         <https://orcid.org/0000-0002-6162-0532> ;
     dcterms:description "Vocabulary for simulated (and measured) powder X-ray diffraction patterns as causal knowledge graphs: what each reflection's position, widths and intensity are made of, which cause produced each contribution, and the observed peaks an analyst would report. Simulated values are information content entities (SimulatedX), not qualities of a real specimen."@en ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-11-24"^^xsd:date ;
+    dcterms:modified "2026-12-23"^^xsd:date ;
+    dcterms:provenance "Authored by the SDLE Research Center (Case Western Reserve University) and verified with HermiT (OWL 2 DL), SHACL, and OntoCheck."@en ;
     dcterms:publisher "SDLE Research Center, Case Western Reserve University"@en ;
+    pav:createdBy <https://orcid.org/0000-0002-0593-5222> ;
     dcterms:rights "Ontology and knowledge graphs: CC BY 4.0. Software: BSD 3-Clause. Crystal structures from the Materials Project (CC BY 4.0)."@en ;
     dcterms:source <https://next-gen.materialsproject.org/> ;
     dcterms:title "XRDSim: powder X-ray diffraction simulation and causal knowledge-graph ontology"@en ;
